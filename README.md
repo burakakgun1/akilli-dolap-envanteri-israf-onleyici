@@ -7,7 +7,7 @@
 
 **TazeKal AI**, evdeki malzemeleri ve son tüketim tarihlerini takip etmeye; önce tüketilmesi gereken ürünleri öne çıkarıp uygun tariflerle gıda israfını azaltmaya yardımcı olan, Türkçe bir mutfak envanteri uygulamasıdır.
 
-> **Canlı demo:** Netlify üzerinde açılıyor. README'ye gerçek Netlify URL'si henüz eklenmedi.
+> **Canlı demo:** [akilli-dolap-envanteri-israf-onleyici.netlify.app](https://akilli-dolap-envanteri-israf-onleyici.netlify.app)
 
 **GitHub deposu:** [burakakgun1/akilli-dolap-envanteri-israf-onleyici](https://github.com/burakakgun1/akilli-dolap-envanteri-israf-onleyici)
 
@@ -94,14 +94,3 @@ Bu projede yapay zekâ, Codex üzerinden planlama, kod üretimi, iyileştirme ve
 
 Tarif eşleştirme şu anda harici bir üretken yapay zekâ servisi veya model API'si çağırmaz. `recipeMatcher.js`, yerel tarif havuzunu ve kullanıcının tarayıcıdaki envanterini deterministik eşleştirme ve öncelik kurallarıyla işler. Yapay zekâ desteği geliştirme sürecinde kod ve dokümantasyon üretimi için kullanılmıştır.
 
-## Veri ve Gizlilik
-
-Uygulamanın mevcut sürümü frontend tabanlıdır. Malzeme ve sayaç verileri kullanılan tarayıcının LocalStorage alanında tutulur. Tarayıcı verilerini temizlemek uygulama verilerini de siler. Farklı cihazlar arasında senkronizasyon veya sunucu yedeklemesi bulunmaz.
-
-## Canlıya Alma
-
-Vercel veya Netlify üzerinde yeni bir proje olarak GitHub deposunu bağlayın. Framework olarak Vite algılanmalıdır; build komutu `npm run build`, çıktı dizini `dist` değeridir. Dağıtım tamamlandıktan sonra en üstteki canlı demo alanına gerçek URL'yi ekleyin.
-
-## Lisans
-
-Bu depo için açık kaynak lisansı henüz tanımlanmamıştır. Public olarak yayımlamadan önce kullanım ve yeniden dağıtım koşullarını belirlemek için uygun bir `LICENSE` dosyası ekleyin.
