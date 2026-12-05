@@ -7,13 +7,19 @@
 
 **TazeKal AI**, evdeki malzemeleri ve son tüketim tarihlerini takip etmeye; önce tüketilmesi gereken ürünleri öne çıkarıp uygun tariflerle gıda israfını azaltmaya yardımcı olan, Türkçe bir mutfak envanteri uygulamasıdır.
 
-> **Canlı demo:** Henüz yayınlanmadı. Vercel veya Netlify dağıtımı tamamlandığında bağlantıyı buraya ekleyin.
+> **Canlı demo:** Netlify üzerinde açılıyor. README'ye gerçek Netlify URL'si henüz eklenmedi.
+
+**GitHub deposu:** [burakakgun1/akilli-dolap-envanteri-israf-onleyici](https://github.com/burakakgun1/akilli-dolap-envanteri-israf-onleyici)
 
 ## Ekran Görüntüsü
 
 ![TazeKal AI Ekran Görüntüsü](./screenshot.png)
 
-Ekran görüntüsünü uygulamanın güncel masaüstü veya mobil görünümünden `screenshot.png` adıyla proje köküne ekleyin.
+*Dashboard ve malzeme envanteri görünümü.*
+
+![TazeKal AI tarif önerileri ekran görüntüsü](./screenshot-recipes.png)
+
+*Tarif eşleştirme çekmecesi ve pişirme adımları.*
 
 ## Temel Özellikler
 
@@ -49,13 +55,13 @@ Ekran görüntüsünü uygulamanın güncel masaüstü veya mobil görünümünd
 Gereksinimler: Node.js 18 veya üzeri ve npm.
 
 ```bash
-git clone https://github.com/GITHUB_KULLANICI_ADIN/tazekal-ai.git
-cd tazekal-ai
+git clone https://github.com/burakakgun1/akilli-dolap-envanteri-israf-onleyici.git
+cd akilli-dolap-envanteri-israf-onleyici
 npm install
 npm run dev
 ```
 
-`GITHUB_KULLANICI_ADIN` değerini GitHub kullanıcı adınızla değiştirin. Vite yerel geliştirme adresini terminalde gösterir (genellikle `http://localhost:5173`).
+Vite yerel geliştirme adresini terminalde gösterir (genellikle `http://localhost:5173`).
 
 Üretim derlemesini yerelde almak için:
 
